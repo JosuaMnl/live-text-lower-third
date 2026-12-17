@@ -16,7 +16,7 @@ Dibangun dengan Laravel 12, Filament 5, dan Laravel Reverb. Halaman output ditul
 - **Daftar lagu petugas** — paste daftar singkat seperti `pembuka 300` / `misa kita 4` / `penutup 500`; sistem mencocokkan nomor ke bank berdasarkan kode buku dan memasang satu set ordinarium sekaligus.
 - **Not angka** — disimpan sebagai markup teks (bukan gambar): garis atas tunggal/dobel, titik oktaf, titik durasi, lengkung, birama; suku kata rata otomatis di bawah notnya.
 - **Auto-rapi** — teks panjang tanpa baris kosong otomatis dipecah menjadi blok 2 baris (sisa 1 baris digabung menjadi 3).
-- **Gambar rundown** — item bisa berisi gambar (mis. thumbnail pembukaan) yang tampil menutup layar penuh di kedua output.
+- **Gambar / slide rundown** — item bisa berisi satu atau banyak gambar (mis. thumbnail pembukaan, atau slide PPT yang diekspor ke PNG) yang tampil menutup layar penuh; tiap gambar satu langkah next/prev. Atur **Tampil di → Full layar saja** agar slide hanya muncul di proyektor/videotron, tidak menutupi livestream.
 - **Export/import ZIP** — pilih misa di tabel → export; file zip berisi data + semua gambar yang direferensikan. Siapkan ibadah di rumah, import di gereja.
 - **Import EasyWorship** — baca `Songs.db` + `SongWords.db` langsung; lirik RTF dikonversi ke teks polos, tiap slide menjadi satu bagian lagu.
 - **Server MCP untuk agen AI** — agen (mis. Hermes) bisa mengisi bank lagu termasuk not angka dan menyusun planning misa lewat MCP (HTTP ber-token atau stdio). Tanpa tool hapus. Lihat [docs/MCP.md](docs/MCP.md).
